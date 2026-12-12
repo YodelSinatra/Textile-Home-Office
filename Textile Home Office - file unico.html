@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Editor Textile con anteprima in tempo reale, guida alla sintassi, stampa ed esportazione.">
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
+<title>Textile Home Office</title>
+<style>
+:root {
+  --bg: #28272f;        /* sfondo esterno */
+  --panel: #cab577;     /* pannelli */
+  --accent: #c1502e;    /* titolo e pulsanti principali */
+  --field: #f6f6f6;     /* campo di input e codice */
+  --tab: #d3d3d3;       /* schede inattive */
+  --muted: #b9b6c4;
+  --serif: "Latin Modern Roman", Georgia, "Times New Roman", serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; padding: 0; }
+
+body {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: #fff;
+  font-family: var(--serif);
+  font-size: 13px;
+}
+
+body > h1 {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 1rem;
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--accent);
+  text-decoration: underline dotted;
+}
+
+.row {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  gap: 1rem;
+  padding: 0 1rem 1rem;
+}
+
+.col {
+  flex: 1 1 50%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.hd {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  min-height: 30px;
+}
+
+label { padding: 4px 0; font-weight: bold; color: #fff; }
+
+#save_state { color: var(--muted); font-size: 12px; padding: 4px 0; }
+
+.actions { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
+
+button, .sx-btn {
+  font-family: inherit;
+  font-size: 12px;
+  color: #000;
+  background: var(--tab);
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  padding: 3px 9px;
+  cursor: pointer;
+}
+button:hover { background: #fff; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 1px;
+}
+
+.panel {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  margin: 0;
+  padding: 4px;
+  background: var(--panel);
+  border: 1px solid var(--bg);
+  outline: none;
+  display: block;
+}
+.panel:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+
+textarea { resize: none; font-family: monospace; font-size: 16px; }
+#tx_input { background: var(--field); }
+#html_output { font-size: 13px; }
+
+/* Schede */
+.tab { margin: 0; padding: 0; list-style: none; display: flex; align-items: flex-end; }
+.tab li { display: block; }
+.tab li a {
+  display: block;
+  padding: 4px 12px;
+  margin: 0 1px;
+  color: #000;
+  background: var(--tab);
+  text-decoration: none;
+}
+.tab li a:hover { background: #fff; }
+.tab .current a {
+  background: var(--panel);
+  padding-bottom: 5px;
+  margin: -1px 1px;
+  border: 1px solid #aaa;
+  border-bottom: 0;
+}
+
+.pane { display: none; }
+.pane.active { display: block; }
+#syntax_guide.active { display: flex; }
+
+#text_preview { padding: 0 1em 4px; overflow: auto; }
+
+/* Scheda Sintassi */
+#syntax_guide { flex-direction: column; padding: 0; color: #000; }
+
+.sx-head {
+  flex: 0 0 auto;
+  padding: 8px;
+  border-bottom: 1px solid rgba(0, 0, 0, .25);
+}
+.sx-search {
+  width: 100%;
+  padding: 6px 8px;
+  font: 14px var(--serif);
+  border: 1px solid #8a7a4b;
+  border-radius: 3px;
+  background: #fff;
+}
+.sx-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 8px;
+  max-height: 96px;
+  overflow: auto;
+}
+.sx-chip {
+  padding: 2px 8px;
+  font-size: 12px;
+  color: #000;
+  background: #e9dfb8;
+  border: 1px solid #8a7a4b;
+  border-radius: 10px;
+  text-decoration: none;
+}
+.sx-chip:hover { background: #fff; }
+.sx-count { min-height: 1.2em; margin-top: 4px; font-size: 12px; color: #333; }
+
+.sx-body { flex: 1 1 auto; min-height: 0; overflow: auto; padding: 4px 10px 16px; }
+.sx-sec h2 {
+  margin: 18px 0 4px;
+  padding-bottom: 2px;
+  font-size: 1.25em;
+  color: var(--bg);
+  border-bottom: 2px solid var(--accent);
+}
+.sx-intro { margin: 4px 0 8px; line-height: 1.4; }
+.sx-ex { margin: 0 0 12px; padding: 6px; background: rgba(255, 255, 255, .35); border-radius: 4px; }
+.sx-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.sx-nota { font-weight: bold; }
+.sx-actions { display: flex; gap: 4px; }
+.sx-insert { color: #fff; background: var(--accent); border-color: #8f3a21; }
+.sx-insert:hover { background: #a3431f; }
+.sx-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px; }
+.sx-grid > div { min-width: 0; }
+.sx-cap { margin-bottom: 2px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: #4a4120; }
+.sx-code {
+  margin: 0;
+  padding: 6px;
+  min-height: 3em;
+  overflow: auto;
+  background: var(--field);
+  border: 1px solid #8a7a4b;
+  font: 12.5px/1.4 monospace;
+}
+.sx-out {
+  padding: 4px 8px;
+  min-height: 3em;
+  overflow: auto;
+  background: #fffdf5;
+  border: 1px dashed #8a7a4b;
+}
+.sx-out > :first-child { margin-top: .4em; }
+.sx-empty { padding: 12px 0; font-style: italic; }
+[hidden] { display: none !important; }
+
+/* Avviso temporaneo */
+#toast {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translate(-50%, 20px);
+  padding: 8px 14px;
+  color: #fff;
+  background: #000;
+  border: 1px solid #666;
+  border-radius: 4px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s, transform .2s;
+}
+#toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* Schermi stretti: le due colonne si impilano */
+@media (max-width: 820px) {
+  html, body { height: auto; }
+  .row { flex-direction: column; }
+  .col { flex: 0 0 auto; height: 80vh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #toast { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<h1>Textile Home Office</h1>
+
+<noscript><p style="padding:0 1rem">Questa applicazione richiede JavaScript.</p></noscript>
+
+<main class="row">
+  <section id="col_left" class="col" aria-label="Editor">
+    <div class="hd">
+      <label for="tx_input">Input</label>
+      <span id="save_state" role="status"></span>
+      <span class="actions">
+        <button type="button" id="btn_download_textile" title="Scarica il testo sorgente">Scarica .textile</button>
+        <button type="button" id="btn_clear" title="Svuota l'editor">Svuota</button>
+      </span>
+    </div>
+    <textarea id="tx_input" class="panel" spellcheck="true" lang="it"></textarea>
+  </section>
+
+  <section id="col_right" class="col" aria-label="Risultato">
+    <div class="hd">
+      <ul class="nav tab" role="tablist">
+        <li class="current" role="presentation"><a href="#text_preview" aria-selected="true">Preview</a></li>
+        <li role="presentation"><a href="#html_output" aria-selected="false">HTML</a></li>
+        <li role="presentation"><a href="#syntax_guide" aria-selected="false">Sintassi</a></li>
+      </ul>
+      <span class="actions">
+        <button type="button" id="btn_print">Stampa</button>
+        <button type="button" id="btn_download_html" title="Scarica il risultato come pagina HTML">Scarica .html</button>
+      </span>
+    </div>
+    <div id="text_preview" class="panel pane active rendered"></div>
+    <textarea id="html_output" class="panel pane" readonly></textarea>
+    <div id="syntax_guide" class="panel pane"></div>
+  </section>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+!function(e,t){"object"==typeof exports&&"object"==typeof module?module.exports=t():"function"==typeof define&&define.amd?define("textile",[],t):"object"==typeof exports?exports.textile=t():e.textile=t()}(this,(function(){return function(e){var t={};function n(r){if(t[r])return t[r].exports;var a=t[r]={i:r,l:!1,exports:{}};return e[r].call(a.exports,a,a.exports,n),a.l=!0,a.exports}return n.m=e,n.c=t,n.d=function(e,t,r){n.o(e,t)||Object.defineProperty(e,t,{enumerable:!0,get:r})},n.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},n.t=function(e,t){if(1&t&&(e=n(e)),8&t)return e;if(4&t&&"object"==typeof e&&e&&e.__esModule)return e;var r=Object.create(null);if(n.r(r),Object.defineProperty(r,"default",{enumerable:!0,value:e}),2&t&&"string"!=typeof e)for(var a in e)n.d(r,a,function(t){return e[t]}.bind(null,a));return r},n.n=function(e){var t=e&&e.__esModule?function(){return e.default}:function(){return e};return n.d(t,"a",t),t},n.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},n.p="",n(n.s=10)}([function(e,t){var n={},r=e.exports={pattern:{punct:"[!-/:-@\\[\\\\\\]-`{-~]",space:"\\s"},escape:function(e){return e.replace(/[-[\]{}()*+?.,\\^$|#\s]/g,"\\$&")},collapse:function(e){return e.replace(/(?:#.*?(?:\n|$))/g,"").replace(/\s+/g,"")},expandPatterns:function(e){return e.replace(/\[:\s*(\w+)\s*:\]/g,(function(t,n){var a=r.pattern[n];if(a)return r.expandPatterns(a);throw new Error("Pattern "+t+" not found in "+e)}))},isRegExp:function(e){return"[object RegExp]"===Object.prototype.toString.call(e)},compile:function(e,t){r.isRegExp(e)&&(1===arguments.length&&(t=(e.global?"g":"")+(e.ignoreCase?"i":"")+(e.multiline?"m":"")),e=e.source);var a=e+(t||"");if(a in n)return n[a];var c=r.expandPatterns(e);return t&&/x/.test(t)&&(c=r.collapse(c)),t&&/s/.test(t)&&(c=c.replace(/([^\\])\./g,"$1[^\\0]")),t=(t||"").replace(/[^gim]/g,""),n[a]=new RegExp(c,t)}}},function(e,t){e.exports=function(e){var t,n=String(e),r=0,a={index:function(){return r},save:function(){return t=r,a},load:function(){return r=t,e=n.slice(r),a},advance:function(t){return r+="string"==typeof t?t.length:t,e=n.slice(r)},skipWS:function(){var t=/^\s+/.exec(e);return t?(r+=t[0].length,e=n.slice(r),t[0]):""},lookbehind:function(e){return e=null==e?1:e,n.slice(r-e,r)},startsWith:function(t){return e.substring(0,t.length)===t},slice:function(t,n){return null!=n?e.slice(t,n):e.slice(t)},valueOf:function(){return e},toString:function(){return e}};return a}},function(e,t,n){var r=n(0),a=n(1);r.pattern.html_id="[a-zA-Z][a-zA-Z\\d:]*",r.pattern.html_attr="(?:\"[^\"]+\"|'[^']+'|[^>\\s]+)";var c=r.compile(/^\s*([^=\s]+)(?:\s*=\s*("[^"]+"|'[^']+'|[^>\s]+))?/),s=r.compile(/^<!--(.+?)-->/,"s"),i=r.compile(/^<\/([:html_id:])([^>]*)>/),l=r.compile(/^<([:html_id:])((?:\s[^=\s/]+(?:\s*=\s*[:html_attr:])?)+)?\s*(\/?)>/),o=r.compile(/^\s*<([:html_id:](?::[a-zA-Z\d]+)*)((?:\s[^=\s/]+(?:\s*=\s*[:html_attr:])?)+)?\s*(\/?)>/),p={area:1,base:1,br:1,col:1,embed:1,hr:1,img:1,input:1,link:1,meta:1,option:1,param:1,wbr:1};function u(e){return s.exec(e)}function f(e){return l.exec(e)}function d(e){return i.exec(e)}function h(e){for(var t,n={};t=c.exec(e);)n[t[1]]="string"==typeof t[2]?t[2].replace(/^(["'])(.*)\1$/,"$2"):null,e=e.slice(t[0].length);return n}e.exports={singletons:p,tokenize:function(e,t,n){var r,c=[],s=!1,i=function(e){return s?e===s:!t||e in t},l={},o=0;e=a(String(e));do{if((r=u(e))&&i("!"))c.push({type:"COMMENT",data:r[1],pos:e.index(),src:r[0]}),e.advance(r[0]);else if((r=d(e))&&i(r[1])){var g={type:"CLOSE",tag:r[1],pos:e.index(),src:r[0]};if(e.advance(r[0]),c.push(g),l[g.tag]--,o--,n&&(!o||!l[g.tag]<0||isNaN(l[g.tag])))return c;s&&(s=null)}else if((r=f(e))&&i(r[1])){var v={type:r[3]||r[1]in p?"SINGLE":"OPEN",tag:r[1],pos:e.index(),src:r[0]};r[2]&&(v.attr=h(r[2])),"script"!==r[1]&&"code"!==r[1]&&"style"!==r[1]||(s=v.tag),"OPEN"===v.type&&(o++,l[v.tag]=(l[v.tag]||0)+1),c.push(v),e.advance(r[0])}else(r=/([^<]+|[^\0])/.exec(e))&&c.push({type:"TEXT",data:r[0],pos:e.index(),src:r[0]}),e.advance(r&&r[0].length||1)}while(e.valueOf());return c},parseHtml:function(e,t){for(var n,r=[],a=[],c=r,s=0;s<e.length;s++)if("COMMENT"===(n=e[s]).type)c.push(["!",n.data]);else if("TEXT"===n.type||"WS"===n.type)c.push(n.data);else if("SINGLE"===n.type)c.push(n.attr?[n.tag,n.attr]:[n.tag]);else if("OPEN"===n.type){var i=n.attr?[n.tag,n.attr]:[n.tag];c.push(i),a.push(i),c=i}else if("CLOSE"===n.type){if(a.length)for(var l=a.length-1;l>=0;l--){if(a[l][0]===n.tag){a.splice(l),c=a[a.length-1]||r;break}}if(!a.length&&t)return r.sourceLength=n.pos+n.src.length,r}return r.sourceLength=n?n.pos+n.src.length:0,r},parseHtmlAttr:h,testCloseTag:d,testOpenTagBlock:function(e){return o.exec(e)},testOpenTag:f,testComment:u}},function(e,t,n){var r=n(1),a=n(9),c=n(0),s=n(4).parseAttr,i=n(12).parseGlyph,l=n(2),o=l.parseHtml,p=l.parseHtmlAttr,u=l.tokenize,f=l.singletons,d=l.testComment,h=l.testOpenTag,g=n(5),v=g.ucaps,x=g.txattr,m=g.txcite;c.pattern.txattr=x,c.pattern.txcite=m,c.pattern.ucaps=v;var y={"*":"strong","**":"b","??":"cite",_:"em",__:"i","-":"del","%":"span","+":"ins","~":"sub","^":"sup","@":"code"},b=/^([[{]?)(__?|\*\*?|\?\?|[-+^~@%])/,$=c.compile(/^!(?!\s)([:txattr:](?:\.[^\n\S]|\.(?:[^./]))?)([^!\s]+?) ?(?:\(((?:[^()]|\([^()]+\))+)\))?!(?::([^\s]+?(?=[!-.:-@[\\\]-`{-~](?:$|\s)|\s|$)))?/),S=c.compile(/^\[!(?!\s)([:txattr:](?:\.[^\n\S]|\.(?:[^./]))?)([^!\s]+?) ?(?:\(((?:[^()]|\([^()]+\))+)\))?!(?::([^\s]+?(?=[!-.:-@[\\\]-`{-~](?:$|\s)|\s|$)))?\]/),A=c.compile(/^((?!TM\)|tm\))[[:ucaps:]](?:[[:ucaps:]\d]{1,}(?=\()|[[:ucaps:]\d]{2,}))(?:\((.*?)\))?(?=\W|$)/),_=c.compile(/^"(?!\s)((?:[^"]|"(?![\s:])[^\n"]+"(?!:))+)"[:txcite:]/),k=/^\["([^\n]+?)":((?:\[[a-z0-9]*\]|[^\]])+)\]/,O=/\s*\(((?:\([^()]*\)|[^()])+)\)$/,j=/^\[(\d+)(!?)\]/;t.parsePhrase=function e(t,n){t=r(t);var l,g,v=a();do{if(t.save(),t.startsWith("\r\n")&&t.advance(1),t.startsWith("\n"))t.advance(1),t.startsWith(" ")?t.advance(1):n.breaks&&v.add(["br"]),v.add("\n");else if(l=/^==(.*?)==/.exec(t))t.advance(l[0]),v.add(l[1]);else{var x=t.lookbehind(1),m=!x||/^[\s<>.,"'?!;:()[\]%{}]$/.test(x);if((l=b.exec(t))&&(m||l[1])){t.advance(l[0]);var T=l[2],w=l[1],E=y[T],P="code"===E;(g=!P&&s(t,E,T))&&(t.advance(g[0]),g=g[1]);var L=void 0,W=void 0;if("["===w)L="^(.*?)",W="(?:])";else if("{"===w)L="^(.*?)",W="(?:})";else{var M=c.escape(T.charAt(0));L=P?"^(\\S+|\\S+.*?\\S)":"^([^\\s".concat(M,"]+|[^\\s").concat(M,"].*?\\S(").concat(M,"*))"),W="(?=$|[\\s.,\"'!?;:()«»„“”‚‘’<>])"}if((l=c.compile("".concat(L,"(").concat(c.escape(T),")").concat(W)).exec(t))&&l[1]){t.advance(l[0]),P?v.add([E,l[1]]):v.add([E,g].concat(e(l[1],n)));continue}t.load()}if((l=$.exec(t))||(l=S.exec(t))){t.advance(l[0]);var C=(g=l[1]&&s(l[1],"img"))?g[1]:{src:""},z=["img",C];C.src=l[2],C.alt=l[3]?C.title=l[3]:"",l[4]&&(z=["a",{href:l[4]},z]),v.add(z)}else if(l=d(t))t.advance(l[0]),v.add(["!",l[1]]);else{if(l=h(t)){t.advance(l[0]);var H=l[1],N=l[3]||l[1]in f,Z=[H];if(l[2]&&Z.push(p(l[2])),N){v.add(Z).add(t.skipWS());continue}if(l=c.compile("^(.*?)(</".concat(H,"\\s*>)"),"s").exec(t)){if(t.advance(l[0]),"code"===H)Z.push(l[1]);else{if("notextile"===H){v.merge(o(u(l[1])));continue}Z=Z.concat(e(l[1],n))}v.add(Z);continue}t.load()}if((l=j.exec(t))&&/\S/.test(x))t.advance(l[0]),v.add(["sup",{class:"footnote",id:"fnr"+l[1]},"!"===l[2]?l[1]:["a",{href:"#fn"+l[1]},l[1]]]);else if(l=A.exec(t)){t.advance(l[0]);var q=["span",{class:"caps"},l[1]];l[2]&&(q=["acronym",{title:l[2]},q]),v.add(q)}else if(m&&(l=_.exec(t))||(l=k.exec(t))){t.advance(l[0]);var R=l[1].match(O),D=R?l[1].slice(0,l[1].length-R[0].length):l[1];(g=s(D,"a"))?(D=D.slice(g[0]),g=g[1]):g={},R&&!D&&(D=R[0],R=""),g.href=l[2],R&&(g.title=R[1]),"$"===D&&(D=g.href.replace(/^(https?:\/\/|ftps?:\/\/|mailto:)/,"")),v.add(["a",g].concat(e(D.replace(/^(\.?\s*)/,""),n)))}else(l=/([a-zA-Z0-9,.':]+|[ \f\r\t\v\xA0\u2028\u2029]+|[^\0])/.exec(t))&&v.add(l[0]),t.advance(l&&l[0].length||1)}}}while(t.valueOf());return v.get().map(i)}},function(e,t){var n=/^\(([^()\n]+)\)/,r=/^(\(+)/,a=/^(\)+)/,c=/^(<>|<|>|=)/,s=/^(<|>|=)/,i=/^(~|\^|-)/,l=/^\\(\d+)/,o=/^\/(\d+)/,p=/^\{([^}]*)\}/,u=/^\s*([^:\s]+)\s*:\s*(.+)\s*$/,f=/^\[([^[\]\n]+)\]/,d={"<":"left","=":"center",">":"right","<>":"justify"},h={"~":"bottom","^":"top","-":"middle"};e.exports={copyAttr:function(e,t){if(e){var n={};for(var r in e)!(r in e)||t&&r in t||(n[r]=e[r]);return n}},parseAttr:function(e,t,g){if((e=String(e))&&"notextile"!==t){var v,x={},m={style:x},y=e,b=/^(?:table|t[dh]|t(?:foot|head|body)|b[qc]|div|notextile|pre|h[1-6]|fn\\d+|p|###)$/.test(t),$="img"===t,S="li"===t,A=!b&&!$&&"a"!==t,_=$?s:c;do{if(v=p.exec(y))v[1].split(";").forEach((function(e){var t=e.match(u);t&&(x[t[1]]=t[2])})),y=y.slice(v[0].length);else if(v=f.exec(y)){var k=y.slice(v[0].length);!k&&A||g&&g===k.slice(0,g.length)?v=null:(m.lang=v[1],y=y.slice(v[0].length))}else if(v=n.exec(y)){var O=y.slice(v[0].length);if(!O&&A||g&&(" "===O[0]||g===O.slice(0,g.length)))v=null;else{var j=v[1].split("#");j[0]&&(m.class=j[0]),j[1]&&(m.id=j[1]),y=O}}else{if(b||S){if(v=r.exec(y)){x["padding-left"]="".concat(v[1].length,"em"),y=y.slice(v[0].length);continue}if(v=a.exec(y)){x["padding-right"]="".concat(v[1].length,"em"),y=y.slice(v[0].length);continue}}if(($||b||S)&&(v=_.exec(y))){var T=d[v[1]];$?m.align=T:x["text-align"]=T,y=y.slice(v[0].length)}else if("td"!==t&&"tr"!==t||!(v=i.exec(y))){if("td"===t){if(v=l.exec(y)){m.colspan=v[1],y=y.slice(v[0].length);continue}if(v=o.exec(y)){m.rowspan=v[1],y=y.slice(v[0].length);continue}}}else x["vertical-align"]=h[v[1]],y=y.slice(v[0].length)}}while(v);var w=[];for(var E in x)w.push("".concat(E,":").concat(x[E]));return w.length?m.style=w.join(";"):delete m.style,y===e?void 0:[e.length-y.length,m]}}}},function(e,t){t.txblocks="(?:b[qc]|div|notextile|pre|h[1-6]|fn\\d+|p|###)",t.ucaps="A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽƁƂƄƆƇƉ-ƋƎ-ƑƓƔƖ-ƘƜƝƟƠƢƤƦƧƩƬƮƯƱ-ƳƵƷƸƼǄǇǊǍǏǑǓǕǗǙǛǞǠǢǤǦǨǪǬǮǱǴǶ-ǸǺǼǾȀȂȄȆȈȊȌȎȐȒȔȖȘȚȜȞȠȢȤȦȨȪȬȮȰȲȺȻȽȾɁɃ-ɆɈɊɌɎḀḂḄḆḈḊḌḎḐḒḔḖḘḚḜḞḠḢḤḦḨḪḬḮḰḲḴḶḸḺḼḾṀṂṄṆṈṊṌṎṐṒṔṖṘṚṜṞṠṢṤṦṨṪṬṮṰṲṴṶṸṺṼṾẀẂẄẆẈẊẌẎẐẒẔẞẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸỺỼỾⱠⱢ-ⱤⱧⱩⱫⱭ-ⱰⱲⱵⱾⱿꜢꜤꜦꜨꜪꜬꜮꜲꜴꜶꜸꜺꜼꜾꝀꝂꝄꝆꝈꝊꝌꝎꝐꝒꝔꝖꝘꝚꝜꝞꝠꝢꝤꝦꝨꝪꝬꝮꝹꝻꝽꝾꞀꞂꞄꞆꞋꞍꞐꞒꞠꞢꞤꞦꞨꞪ",t.txcite=":((?:[^\\s()]|\\([^\\s()]+\\)|[()])+?)(?=[!-\\.:-@\\[\\\\\\]-`{-~]+(?:$|\\s)|$|\\s)";var n=t.attr_class="\\([^\\)]+\\)",r=t.attr_style="\\{[^\\}]+\\}",a=t.attr_lang="\\[[^\\[\\]]+\\]",c=t.attr_align="(?:<>|<|>|=)",s=t.attr_pad="[\\(\\)]+",i=t.txattr="(?:".concat(n,"|").concat(r,"|").concat(a,"|").concat(c,"|").concat(s,")*");t.txlisthd="[\\t ]*(\\*|\\#(?:_|\\d+)?)".concat(i,"(?: +\\S|\\.\\s*(?=\\S|\\n))"),t.txlisthd2="[\\t ]*[\\#\\*]*(\\*|\\#(?:_|\\d+)?)".concat(i,"(?: +\\S|\\.\\s*(?=\\S|\\n))")},function(e,t){e.exports=function(e,t){if(t)for(var n in t)e[n]=t[n];return e}},function(e,t,n){function r(e){return(r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e})(e)}var a=n(2).singletons;function c(e,t){return e.replace(/&(?!(#\d{2,}|#x[\da-fA-F]{2,}|[a-zA-Z][a-zA-Z1-4]{1,6});)/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,t?"&quot;":'"').replace(/'/g,t?"&#39;":"'")}e.exports={reIndent:function e(t,n){return n?t.map((function(t){if(/^\n\t+/.test(t))if(n<0)t=t.slice(0,n);else for(var r=0;r<n;r++)t+="\t";else if(Array.isArray(t))return e(t,n);return t})):t},toHTML:function e(t){if("string"==typeof(t=t.concat()))return c(t);var n=t.shift(),s={},i="",l=[];for(t.length&&"object"===r(t[0])&&!Array.isArray(t[0])&&(s=t.shift());t.length;)l.push(e(t.shift()));for(var o in s)i+=null==s[o]?" ".concat(o):" ".concat(o,'="').concat(c(String(s[o]),!0),'"');return"!"===n?"\x3c!--".concat(l.join(""),"--\x3e"):n in a||n.indexOf(":")>-1&&!l.length?"<".concat(n).concat(i," />"):"<".concat(n).concat(i,">").concat(l.join(""),"</").concat(n,">")},escape:c}},function(e,t,n){var r=n(9),a=n(1),c=n(0),s=n(11),i=n(2),l=i.parseHtml,o=i.tokenize,p=i.parseHtmlAttr,u=i.singletons,f=i.testComment,d=i.testOpenTagBlock,h=n(3).parsePhrase,g=n(4),v=g.copyAttr,x=g.parseAttr,m=n(13),y=m.testList,b=m.parseList,$=n(14),S=$.testDefList,A=$.parseDefList,_=n(15),k=_.testTable,O=_.parseTable,j=n(5),T=j.txblocks,w=j.txlisthd,E=j.txattr;c.pattern.txblocks=T,c.pattern.txlisthd=w,c.pattern.txattr=E;var P={p:0,hr:0,ul:1,ol:0,li:0,div:1,pre:0,object:1,script:0,noscript:0,blockquote:1,notextile:1},L=c.compile(/^([:txblocks:])/),W=c.compile(/^(.*?)($|\r?\n(?=[:txlisthd:])|\r?\n(?:\s*\n|$)+)/,"s"),M=c.compile(/^(.*?)($|\r?\n(?=[:txlisthd:])|\r?\n+(?=[:txblocks:][:txattr:]\.))/,"s"),C=c.compile(/^(.*?)($|\r?\n(?:\s*\n|$)+)/,"s"),z=c.compile(/^(.*?)($|\r?\n+(?=[:txblocks:][:txattr:]\.))/,"s"),H=/^(---+|\*\*\*+|___+)(\r?\n\s+|$)/,N=c.compile(/^\[([^\]]+)\]((?:https?:\/\/|\/)\S+)(?:\s*\n|$)/),Z=/^fn\d+$/,q=Object.prototype.hasOwnProperty;function R(e){for(var t=1;t<(arguments.length<=1?0:arguments.length-1);t++){var n=t+1<1||arguments.length<=t+1?void 0:arguments[t+1];if(null!=n)for(var r in n)q.call(n,r)&&(e[r]=n[r])}return e}function D(e,t,n,r,a){t=t||"p";var c=[];return e.split(/(?:\r?\n){2,}/).forEach((function(e,s){"p"===t&&/^\s/.test(e)?(e=e.replace(/\r?\n[\t ]/g," ").trim(),c=c.concat(h(e,a))):(r&&s&&c.push(r),c.push(n?[t,n].concat(h(e,a)):[t].concat(h(e,a))))})),c}t.parseFlow=function e(t,n){var c,i,g=r();for(t=a(t.replace(/^( *\r?\n)+/,""));t.valueOf();)if(t.save(),i=N.exec(t))c||(c={}),t.advance(i[0]),c[i[1]]=i[2];else{if(g.linebreak(),i=L.exec(t)){t.advance(i[0]);var m=i[0],$=x(t,m);if($&&(t.advance($[0]),$=$[1]),i=/^\.(\.?)(?:\s|(?=:))/.exec(t)){var _=!!i[1],j=_?M:W;if("bc"!==m&&"pre"!==m||(j=_?z:C),i=j.exec(t.advance(i[0])),t.advance(i[0]),"bq"===m){var T=i[1];(i=/^:(\S+)\s+/.exec(T))&&($||($={}),$.cite=i[1],T=T.slice(i[0].length));var w=D(T,"p",v($,{cite:1,id:1}),"\n",n);g.add(["blockquote",$,"\n"].concat(w).concat(["\n"]))}else if("bc"===m){var E=$?v($,{id:1}):null;g.add(["pre",$,E?["code",E,i[1]]:["code",i[1]]])}else if("notextile"===m)g.merge(l(o(i[1])));else if("###"===m);else if("pre"===m)g.add(["pre",$,i[1]]);else if(Z.test(m)){var q=m.replace(/\D+/g,"");$||($={}),$.class=($.class?$.class+" ":"")+"footnote",$.id="fn"+q,g.add(["p",$,["a",{href:"#fnr"+q},["sup",q]]," "].concat(h(i[1],n)))}else g.merge(D(i[1],m,$,"\n",n));continue}t.load()}if(i=f(t))t.advance(i[0]+(/(?:\s*\n+)+/.exec(t)||[])[0]),g.add(["!",i[1]]);else{if(i=d(t)){var F=i[1];if(F in P)if(i[3]||F in u){if(t.advance(i[0]),/^\s*(\n|$)/.test(t)){var I=[F];i[2]&&I.push(p(i[2])),g.add(I),t.skipWS();continue}}else if("pre"===F){var G=o(t,{pre:1,code:1},F),B=l(G,!0);if(t.load().advance(B.sourceLength),/^\s*(\n|$)/.test(t)){g.merge(B),t.skipWS();continue}}else if("notextile"===F){for(var X=o(t,null,F),J=1;/^\s+$/.test(X[J].src);)J++;var K=l(X.slice(J,-1),!0),Q=X.pop();if(t.load().advance(Q.pos+Q.src.length),/^\s*(\n|$)/.test(t)){g.merge(K),t.skipWS();continue}}else{t.skipWS();for(var U=o(t,null,F),V=U.pop(),Y=1;U[Y]&&/^[\n\r]+$/.test(U[Y].src);)Y++;if(V.tag===F){var ee=U.length>1?t.slice(U[Y].pos,V.pos):"";if(t.advance(V.pos+V.src.length),/^\s*(\n|$)/.test(t)){var te=[F];if(i[2]&&te.push(p(i[2])),"script"===F||"style"===F)te.push(ee);else{var ne=ee.replace(/^\n+/,"").replace(/\s*$/,""),re=/\n\r?\n/.test(ne)||"ol"===F||"ul"===F,ae=re?e(ne,n):h(ne,R({},n,{breaks:!1}));(re||/^\n/.test(ee))&&te.push("\n"),(re||/\s$/.test(ee))&&ae.push("\n"),te=te.concat(ae)}g.add(te),t.skipWS();continue}}}t.load()}(i=H.exec(t))?(t.advance(i[0]),g.add(["hr"])):(i=y(t))?(t.advance(i[0]),g.add(b(i[0],n))):(i=S(t))?(t.advance(i[0]),g.add(A(i[0],n))):(i=k(t))?(t.advance(i[0]),g.add(O(i[1],n))):(i=W.exec(t),g.merge(D(i[1],"p",void 0,"\n",n)),t.advance(i[0]))}}return c?s(g.get(),c):g.get()}},function(e,t){e.exports=function(e){var t=Array.isArray(e)?e:[];return{add:function(e){return"string"==typeof e&&"string"==typeof t[t.length-1]?t[t.length-1]+=e:Array.isArray(e)?t.push(e.filter((function(e){return void 0!==e}))):e&&t.push(e),this},merge:function(e){for(var t=0,n=e.length;t<n;t++)this.add(e[t]);return this},linebreak:function(){t.length&&this.add("\n")},get:function(){return t}}}},function(e,t,n){var r=n(6),a=n(7).toHTML,c=n(8).parseFlow,s=n(2).parseHtml;function i(e,t){return t=r(r({},i.defaults),t||{}),c(e,t).map(a).join("")}e.exports=i,i.defaults={breaks:!0},i.setOptions=i.setoptions=function(e){return r(i.defaults,e),this},i.parse=i.convert=i,i.html_parser=s,i.jsonml=function(e,t){return t=r(r({},i.defaults),t||{}),["html"].concat(c(e,t))},i.serialize=a},function(e,t){function n(e){return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e})(e)}e.exports=function e(t,r){if(Array.isArray(t)){if("a"===t[0]){var a=t[1];"object"===n(a)&&"href"in a&&a.href in r&&(a.href=r[a.href])}for(var c=0,s=t.length;c<s;c++)Array.isArray(t[c])&&e(t[c],r)}return t}},function(e,t,n){var r=n(0),a=/(\w)'(\w)/g,c=/([^-]|^)->/,s=r.compile(/([^\s[(])"(?=$|\s|[:punct:])/g),i=r.compile(/([^\s[(])'(?=$|\s|[:punct:])/g),l=/(\b ?|\s|^)(?:\(C\)|\[C\])/gi,o=/([\d.,]+['"]? ?)x( ?)(?=[\d.,]['"]?)/g,p=r.compile(/(\d*[.,]?\d+)"(?=\s|$|[:punct:])/g),u=/([^.]?)\.{3}/g,f=/(^|[\s\w])--([\s\w]|$)/g,d=/ - /g,h=/"/g,g=/'/g,v=/(\b ?|\s|^)(?:\(R\)|\[R\])/gi,x=r.compile(/(\d*[.,]?\d+)'(?=\s|$|[:punct:])/g),m=/(\b ?|\s|^)(?:\((?:TM|tm)\)|\[(?:TM|tm)\])/g;t.parseGlyph=function(e){return"string"!=typeof e?e:e.replace(c,"$1&#8594;").replace(o,"$1&#215;$2").replace(u,"$1&#8230;").replace(f,"$1&#8212;$2").replace(d," &#8211; ").replace(m,"$1&#8482;").replace(v,"$1&#174;").replace(l,"$1&#169;").replace(p,"$1&#8243;").replace(s,"$1&#8221;").replace(h,"&#8220;").replace(x,"$1&#8242;").replace(a,"$1&#8217;$2").replace(i,"$1&#8217;").replace(g,"&#8216;").replace(/[([]1\/4[\])]/,"&#188;").replace(/[([]1\/2[\])]/,"&#189;").replace(/[([]3\/4[\])]/,"&#190;").replace(/[([]o[\])]/,"&#176;").replace(/[([]\+\/-[\])]/,"&#177;")}},function(e,t,n){var r=n(1),a=n(0),c=n(6),s=n(4).parseAttr,i=n(3).parsePhrase,l=n(5),o=l.txlisthd,p=l.txlisthd2;a.pattern.txlisthd=o,a.pattern.txlisthd2=p;var u=a.compile(/^((?:[:txlisthd:][^\0]*?(?:\r?\n|$))+)(\s*\n|$)/,"s"),f=a.compile(/^([#*]+)([^\0]+?)(\n(?=[:txlisthd2:])|$)/,"s");function d(e){for(var t="\n";e--;)t+="\t";return t}e.exports={testList:function(e){return u.exec(e)},parseList:function(e,t){e=r(e.replace(/(^|\r?\n)[\t ]+/,"$1"));for(var n,a,l,o,p=[],u={},h=t._lst||{},g=0;a=f.exec(e);){var v=["li"],x=a[1].length,m="#"===a[1].substr(-1)?"ol":"ul",y=null,b=void 0,$=void 0,S=void 0,A=void 0;if((l=/^(_|\d+)/.exec(a[2]))&&(g=isFinite(l[1])?parseInt(l[1],10):h[x]||u[x]||1,a[2]=a[2].slice(l[1].length)),(S=s(a[2],"li"))&&(a[2]=a[2].slice(S[0]),S=S[1]),/^\.\s*$/.test(a[2]))n=S||{},e.advance(a[0]);else{for(;p.length<x;)b=[m,{},d(p.length+1),y=["li"]],($=p[p.length-1])&&($.li.push(d(p.length)),$.li.push(b)),p.push({ul:b,li:y,att:0}),u[p.length]=1;for(;p.length>x;)(A=p.pop()).ul.push(d(p.length)),1!==A.att||A.ul[3][1].substr||c(A.ul[1],A.ul[3].splice(1,1)[0]);$=p[p.length-1],g&&($.ul[1].start=g,u[x]=g,g=0),n&&($.att=9,c($.ul[1],n),n=null),y||($.ul.push(d(p.length),v),$.li=v),S&&($.li.push(S),$.att++),Array.prototype.push.apply($.li,i(a[2].trim(),t)),e.advance(a[0]),u[x]=(u[x]||0)+1}}for(t._lst=u;p.length;)(o=p.pop()).ul.push(d(p.length)),1!==o.att||o.ul[3][1].substr||c(o.ul[1],o.ul[3].splice(1,1)[0]);return o.ul}}},function(e,t,n){var r=n(1),a=/^((?:- (?:[^\n]\n?)+?)+:=(?: *\n[^\0]+?=:(?:\n|$)|(?:[^\0]+?(?:$|\n(?=\n|- )))))+/,c=/^((?:- (?:[^\n]\n?)+?)+):=( *\n[^\0]+?=:\s*(?:\n|$)|(?:[^\0]+?(?:$|\n(?=\n|- ))))/;t.testDefList=function(e){return a.exec(e)},t.parseDefList=function(e,t){e=r(e.trim());for(var a,s,i,l=n(3).parsePhrase,o=n(8).parseFlow,p=["dl","\n"];i=c.exec(e);){for(a=i[1].split(/(?:^|\n)- /).slice(1);a.length;)p.push("\t",["dt"].concat(l(a.shift().trim(),t)),"\n");s=i[2].trim(),p.push("\t",["dd"].concat(/=:$/.test(s)?o(s.slice(0,-2).trim(),t):l(s,t)),"\n"),e.advance(i[0])}return p}},function(e,t,n){var r=n(0),a=n(6),c=n(1),s=n(4).parseAttr,i=n(3).parsePhrase,l=n(7).reIndent,o=n(5).txattr;r.pattern.txattr=o;var p=r.compile(/^((?:table[:txattr:]\.(?:\s(.+?))\s*\n)?(?:(?:[:txattr:]\.[^\n\S]*)?\|.*?\|[^\n\S]*(?:\n|$))+)([^\n\S]*\n+)?/,"s"),u=/^table(_?)([^\n]*?)\.(?:[ \t](.+?))?\s*\n/,f=r.compile(/^(?:\|([~^-][:txattr:])\.\s*\n)?([:txattr:]\.[^\n\S]*)?\|(.*?)\|[^\n\S]*(\n|$)/,"s"),d=/^\|=([^\n+]*)\n/,h=/^\|:([^\n+]*)\|[\r\t ]*\n/,g=/^\|([\^\-~])([^\n+]*)\.[ \t\r]*\n/,v={"^":"thead","~":"tfoot","-":"tbody"};function x(e){var t=["colgroup",{}];return e.split("|").forEach((function(e,n){var r,c=n?{}:t[1],i=e.trim();i&&((r=/^\\(\d+)/.exec(i))&&(c.span=+r[1],i=i.slice(r[0].length)),(r=s(i,"col"))&&(a(c,r[1]),i=i.slice(r[0])),(r=/\b\d+\b/.exec(i))&&(c.width=+r[0])),n&&t.push("\n\t\t",["col",c])})),t.concat(["\n\t"])}e.exports={parseColgroup:x,parseTable:function(e,t){e=c(e.trim());var n,r,o,p,m,y,b,$,S=[],A={},_=0,k=function(e,t){o=[e,t||{}],S.push(o)};($=u.exec(e))&&(e.advance($[0]),(y=s($[2],"table"))&&a(A,y[1]),$[3]&&(A.summary=$[3])),($=d.exec(e))&&(r=["caption"],(y=s($[1],"caption"))&&(r.push(y[1]),$[1]=$[1].slice(y[0])),/\./.test($[1])?(r.push($[1].slice(1).replace(/\|\s*$/,"").trim()),_++,e.advance($[0])):r=null);do{if($=h.exec(e))n=x($[1]),_++;else if($=g.exec(e)){var O=v[$[1]]||"tbody";k(O,(y=s("".concat($[2]," "),O))&&y[1]),_++}else if($=f.exec(e)){o||k("tbody"),p=["tr"],$[2]&&(y=s($[2],"tr"))&&p.push(y[1]),o.push("\n\t\t",p),m=c($[3]);do{m.save();var j=m.startsWith("_"),T=[j?"th":"td"];if(j&&m.advance(1),(y=s(m,"td"))&&(m.advance(y[0]),T.push(y[1])),y||j){var w=/^\.\s*/.exec(m);w?m.advance(w[0]):(T=["td"],m.load())}var E=/^(==.*?==|[^|])*/.exec(m);T=T.concat(i(E[0],t)),p.push("\n\t\t\t",T),b="|"===m.valueOf().charAt(E[0].length),m.advance(E[0].length+1)}while(b);p.push("\n\t\t")}$&&e.advance($[0])}while($);var P=["table",A];return _?(r&&P.push("\n\t",r),n&&P.push("\n\t",n),S.forEach((function(e){P.push("\n\t",e.concat(["\n\t"]))}))):P=P.concat(l(S[0].slice(2),-1)),P.push("\n"),P},testTable:function(e){return p.exec(e)}}}])}));
+
+</script>
+<script>
+/* Guida alla sintassi Textile: contenuto della scheda "Sintassi".
+   Ogni sezione ha: id, titolo, intro (testo semplice) ed esempi { nota, codice }.
+   Gli esempi vengono mostrati come codice, con anteprima reale e pulsanti Inserisci / Copia. */
+(function (root) {
+  var S = String.raw;
+
+  var SINTASSI = [
+    {
+      id: 'paragrafi',
+      titolo: 'Paragrafi e allineamento',
+      intro: 'Un paragrafo è una o più righe separate da una riga vuota. Un a capo semplice dentro il paragrafo diventa <br />. Si può anche indicare il blocco in modo esplicito con "p.". Una riga che inizia con uno spazio viene lasciata senza il tag <p>.',
+      esempi: [
+        { nota: 'Paragrafi e a capo', codice: S`Questo è il primo paragrafo.
+
+Questo è il secondo.
+Questa riga va a capo nello stesso paragrafo.
+
+p. Paragrafo dichiarato in modo esplicito.
+
+ Questa riga inizia con uno spazio: nessun tag p attorno.` },
+        { nota: 'Allineamento: < sinistra, > destra, = centro, <> giustificato', codice: S`p<. Allineato a sinistra (predefinito).
+
+p>. Allineato a destra.
+
+p=. Centrato.
+
+p<>. Giustificato.
+
+h3>. Anche i titoli si allineano: questo è a destra.` },
+        { nota: 'Rientri: una parentesi per ogni em di padding', codice: S`p(. Rientro sinistro di 1em.
+
+p((. Rientro sinistro di 2em.
+
+p))). Rientro destro di 3em.` }
+      ]
+    },
+    {
+      id: 'titoli',
+      titolo: 'Titoli',
+      intro: 'Da h1. a h6. (livelli da 1 a 6). Dopo un titolo serve una riga vuota.',
+      esempi: [
+        { nota: 'Sei livelli di titolo', codice: S`h1. Titolo di livello 1
+
+h2. Titolo di livello 2
+
+h3. Titolo di livello 3
+
+h4. Titolo di livello 4
+
+h5. Titolo di livello 5
+
+h6. Titolo di livello 6` }
+      ]
+    },
+    {
+      id: 'stili',
+      titolo: 'Stili del testo',
+      intro: 'Si racchiude il testo tra simboli. Per applicare lo stile a una parte di parola si usano le parentesi quadre attorno al simbolo.',
+      esempi: [
+        { nota: 'Grassetto e corsivo', codice: S`*testo strong* (grassetto semantico)
+**testo bold** (grassetto)
+_testo em_ (enfasi, corsivo semantico)
+__testo italic__ (corsivo)
+
+Dentro una parola: gras[*se*]tto e cor[_si_]vo.` },
+        { nota: 'Apici e pedici (servono gli spazi, oppure le quadre)', codice: S`Il 2 ^o^ posto e H ~2~ O sono scritti con spazi.
+
+Senza spazi: 2[^o^] posto e H[~2~]O.` },
+        { nota: 'Testo cancellato, inserito, citazione, codice in linea', codice: S`Prezzo -vecchio- +nuovo+ in offerta.
+
+??Titolo di un'opera citata??
+
+Il comando @ls -la@ mostra i file.` },
+        { nota: 'Maiuscoletto automatico e acronimi con spiegazione', codice: S`La NATO e l'ONU sono sigle riconosciute in automatico.
+
+IVASS(Istituto per la Vigilanza sulle Assicurazioni) e RCA(Responsabilità Civile Auto).` }
+      ]
+    },
+    {
+      id: 'elenchi',
+      titolo: 'Elenchi',
+      intro: 'Asterisco per gli elenchi puntati, cancelletto per quelli numerati, trattino e := per i glossari. Più simboli ripetuti indicano i livelli.',
+      esempi: [
+        { nota: 'Elenco puntato con livelli', codice: S`* Primo elemento
+** Sotto-elemento
+* Secondo elemento
+** Altro sotto-elemento
+*** Tre livelli` },
+        { nota: 'Elenco numerato, anche annidato', codice: S`# Voce uno
+# Voce due
+## Voce due-a
+## Voce due-b
+# Voce tre` },
+        { nota: 'Numerato che parte da un numero e riprende dopo un altro blocco', codice: S`#5 Voce 5
+# Voce 6
+
+Paragrafo intermedio.
+
+#_ Voce 7 (continua dalla lista precedente)
+# Voce 8` },
+        { nota: 'Elenco di definizioni', codice: S`- Franchigia := importo che resta a carico dell'assicurato
+- Massimale := limite massimo di risarcimento
+- Voce lunga :=
+Definizione su più righe
+con paragrafi =:` }
+      ]
+    },
+    {
+      id: 'citazioni',
+      titolo: 'Citazioni e testo preformattato',
+      intro: 'bq. per le citazioni (con .. si estende su più paragrafi fino al blocco successivo). pre. conserva spazi e a capo.',
+      esempi: [
+        { nota: 'Citazione semplice e con URL della fonte', codice: S`bq. Questa è una citazione.
+
+bq.:https://example.com Citazione con indirizzo della fonte nell'attributo cite.` },
+        { nota: 'Citazione su più paragrafi (due punti)', codice: S`bq.. Prima parte della citazione.
+
+Seconda parte, dopo una riga vuota.
+
+p. La citazione termina quando inizia un altro blocco.` },
+        { nota: 'Testo preformattato', codice: S`pre. Gli   spazi
+    e l'indentazione restano.
+
+pre.. Blocco preformattato
+
+con righe vuote al suo interno.
+
+p. Fine del blocco.` }
+      ]
+    },
+    {
+      id: 'codice',
+      titolo: 'Blocchi di codice',
+      intro: 'bc. per un blocco di codice, bc.. per quello con righe vuote, @testo@ per il codice dentro una frase.',
+      esempi: [
+        { nota: 'Blocco di codice', codice: S`bc. function saluta() {
+  return "ciao";
+}
+
+Fuori dal blocco.` },
+        { nota: 'Blocco di codice con righe vuote', codice: S`bc.. Prima riga
+
+Dopo una riga vuota, ancora codice.
+
+p. Un nuovo blocco chiude il codice.` }
+      ]
+    },
+    {
+      id: 'linea',
+      titolo: 'Linea orizzontale',
+      intro: 'Tre o più trattini, asterischi o trattini bassi, da soli su una riga.',
+      esempi: [
+        { nota: 'Linea di separazione', codice: S`Sopra la linea.
+
+---
+
+Sotto la linea.` }
+      ]
+    },
+    {
+      id: 'link',
+      titolo: 'Link',
+      intro: 'Testo tra virgolette, due punti e indirizzo. Il titolo va tra parentesi tonde in fondo al testo, dentro le virgolette. Le parentesi quadre eliminano le ambiguità.',
+      esempi: [
+        { nota: 'Link semplice e con titolo', codice: S`"Testo del link":https://example.com e altro testo.
+
+"Passa il mouse(titolo del link)":https://example.com` },
+        { nota: 'Quadre per evitare ambiguità', codice: S`["Textile su Wikipedia":https://it.wikipedia.org/wiki/Textile_(linguaggio_di_markup)]` },
+        { nota: 'Link con nome, utili se l\'indirizzo si ripete', codice: S`Il "sito":sito e di nuovo il "sito":sito.
+
+[sito]https://example.com/` },
+        { nota: 'Mostrare l\'indirizzo stesso come testo ($)', codice: S`"$":https://example.com` }
+      ]
+    },
+    {
+      id: 'immagini',
+      titolo: 'Immagini',
+      intro: 'Indirizzo dell\'immagine tra punti esclamativi. Il testo alternativo va tra parentesi dopo l\'indirizzo; si può aggiungere un link.',
+      esempi: [
+        { nota: 'Immagine, con testo alternativo, con link', codice: S`!https://example.com/immagine.png!
+
+!https://example.com/immagine.png(testo alternativo)!
+
+!https://example.com/immagine.png(testo alternativo)!:https://example.com` },
+        { nota: 'Immagine centrata con stile CSS', codice: S`!{display:block;margin:0 auto;}https://example.com/immagine.png(centrata)!` }
+      ]
+    },
+    {
+      id: 'note',
+      titolo: 'Note a piè pagina',
+      intro: 'Il richiamo è un numero tra quadre, la nota si scrive con fnN. all\'inizio di un paragrafo. Il punto esclamativo toglie il link dal richiamo. Le note automatiche (note# e notelist) non sono supportate da questa versione di Textile.',
+      esempi: [
+        { nota: 'Nota con richiamo cliccabile', codice: S`Una frase con nota.[1]
+
+fn1. Testo della nota, con un "link":https://example.com.` },
+        { nota: 'Nota senza link nel richiamo', codice: S`Altra frase.[2!]
+
+fn2. Nota collegata senza link.` }
+      ]
+    },
+    {
+      id: 'tabelle',
+      titolo: 'Tabelle',
+      intro: 'Le celle sono separate da |. Per l\'intestazione si usa |_. davanti alla cella. Attenzione: la sintassi stile Markdown (righe con :--- e ---:) non è supportata da Textile.',
+      esempi: [
+        { nota: 'Tabella semplice con intestazione', codice: S`|_. Compagnia |_. Premio |
+| Alfa | 450 |
+| Beta | 520 |` },
+        { nota: 'Intestazione separata (thead): |^. sopra e |-. sotto', codice: S`|^.
+|_. Voce |_. Importo |
+|-.
+| Danni | 1000 |
+| Spese | 200 |` },
+        { nota: 'Piede (tfoot): |~. sopra e |-. sotto, poi il corpo della tabella', codice: S`|~.
+|\2=. Totale 1200 |
+|-.
+| Danni | 1000 |
+| Spese | 200 |` },
+        { nota: 'Didascalia con |=. e stile sulla tabella', codice: S`table{border:1px solid red}.
+|=. Didascalia della tabella
+|_. A |_. B |
+| 1 | 2 |` },
+        { nota: 'Attributi su cella (a destra, colori), riga e tabella', codice: S`table(miaclasse).
+|a|{color:red}. rosso|>. destra|
+(rigaspeciale). |x|y|z|` },
+        { nota: 'Unione di colonne (\\) e di righe (/)', codice: S`|\2. occupa due colonne |
+| col 1 | col 2 |
+
+|/3. occupa tre righe | riga a |
+| riga b |
+| riga c |` },
+        { nota: 'Allineamento verticale e orizzontale nelle celle', codice: S`|^. in alto|-. al centro|~. in basso|
+
+|<. sinistra|=. centro|>. destra|` }
+      ]
+    },
+    {
+      id: 'caratteri',
+      titolo: 'Caratteri e simboli',
+      intro: 'Molte sequenze vengono convertite in automatico in simboli tipografici. Per lasciare un testo così com\'è si usa ==testo==.',
+      esempi: [
+        { nota: 'Marchi e copyright', codice: S`Registrato (r), marchio (tm), copyright (c)` },
+        { nota: 'Puntini, frecce, moltiplicazione', codice: S`Tre punti diventano puntini di sospensione...
+
+Una freccia si scrive così ->
+
+Dimensioni: 3 x 5` },
+        { nota: 'Trattini: uno tra spazi è breve, due consecutivi sono lunghi', codice: S`Da ottobre - novembre 2026 (trattino breve).
+
+Una frase--con inciso--e un'altra -- con spazi (trattino lungo).` },
+        { nota: 'Frazioni e simboli matematici', codice: S`Un quarto: (1/4)
+Metà: (1/2)
+Tre quarti: (3/4)
+Gradi: 20(o)C
+Più o meno: (+/-)` },
+        { nota: 'Virgolette dritte convertite in tipografiche; == le lascia dritte', codice: S`"queste", 'queste' e l'apostrofo diventano tipografici.
+
+==Queste "virgolette" restano dritte.==` },
+        { nota: 'Caratteri speciali HTML', codice: S`Maggiore > minore < e commerciale & vengono convertiti in entità.` }
+      ]
+    },
+    {
+      id: 'css',
+      titolo: 'Stili, classi e id',
+      intro: 'Si aggiungono subito dopo il nome del blocco: {stile CSS} tra graffe, (classe) tra parentesi, (#id) con cancelletto, [lingua] tra quadre.',
+      esempi: [
+        { nota: 'Stile, classe e id su un paragrafo', codice: S`p{color:blue}. Paragrafo blu.
+
+p(mia-classe). Paragrafo con classe.
+
+p(#mio-id). Paragrafo con id.
+
+p(classe#id){font-weight:bold}. Tutti insieme.` },
+        { nota: 'Lingua del testo', codice: S`p[en]. This paragraph is in English.` }
+      ]
+    },
+    {
+      id: 'span',
+      titolo: 'Span e div',
+      intro: '%testo% crea uno span in linea, div. crea un blocco contenitore. Entrambi accettano stili e classi.',
+      esempi: [
+        { nota: 'Span con stile e div con classe', codice: S`Una parola %{color:green}verde% nel testo e %(evidenza)classe% su uno span.
+
+div(riquadro). Contenuto dentro un div.` }
+      ]
+    },
+    {
+      id: 'html',
+      titolo: 'HTML e commenti',
+      intro: 'Si può usare HTML direttamente. Per escludere un blocco dalla conversione c\'è notextile. I commenti iniziano con ###. e non appaiono nel risultato.',
+      esempi: [
+        { nota: 'Commenti (non visibili nel risultato)', codice: S`###. Questo commento non compare.
+
+###.. Commento su più righe.
+
+Anche questa riga è commento.
+
+p. Qui il testo torna normale.` },
+        { nota: 'HTML diretto e blocco senza conversione', codice: S`<div style="padding:6px;border:1px solid #888;">Scritto a mano</div>
+
+notextile. <b>*Questo asterisco non diventa grassetto*</b>` }
+      ]
+    }
+  ];
+
+  if (typeof module === 'object' && module.exports) { module.exports = SINTASSI; }
+  else { root.SINTASSI = SINTASSI; }
+})(typeof window !== 'undefined' ? window : this);
+
+</script>
+<script>
+/* Textile Home Office
+   Dipendenze: textile.js (libreria di conversione) e sintassi.js (contenuto della scheda Sintassi). */
+(function () {
+  'use strict';
+
+  /* ---------- Utilità ---------- */
+
+  const $ = (selector, root) => (root || document).querySelector(selector);
+  const $$ = (selector, root) => Array.from((root || document).querySelectorAll(selector));
+
+  const STORAGE_KEY = 'textile-dingus';
+
+  // localStorage può essere bloccato (navigazione privata, file locali in alcuni browser)
+  const store = {
+    get() { try { return localStorage.getItem(STORAGE_KEY); } catch (e) { return null; } },
+    set(value) { try { localStorage.setItem(STORAGE_KEY, value); return true; } catch (e) { return false; } }
+  };
+
+  const DEFAULT_TEXT = [
+    'h1. Benvenuto in Textile Home Office',
+    '',
+    "Scrivi qui a sinistra: l'anteprima a destra si aggiorna mentre digiti.",
+    '',
+    'h2. Come iniziare',
+    '',
+    '* Apri la scheda *Sintassi* per vedere tutti i comandi, con esempi pronti da inserire',
+    '* Il testo viene salvato in automatico nel browser',
+    '* Con *Stampa* e *Scarica .html* esporti il risultato',
+    '',
+    'Un po\' di _enfasi_, un elenco e una tabella:',
+    '',
+    '|_. Voce |_. Valore |',
+    '| Prima | 1 |',
+    '| Seconda | 2 |'
+  ].join('\n');
+
+  // Stile del testo convertito: usato nell'anteprima, negli esempi della guida, in stampa ed export
+  const RENDERED_CSS = [
+    '.rendered{color:#000;font-size:14px;line-height:1.4;overflow-wrap:anywhere}',
+    '.rendered h1{line-height:1.1;font-size:2em}',
+    '.rendered h2{line-height:1.1;font-size:1.6em}',
+    '.rendered h3{line-height:1.14;font-size:1.36em}',
+    '.rendered h4{line-height:1.2;font-size:1.14em}',
+    '.rendered h5,.rendered h6{line-height:1.24;font-size:1em}',
+    '.rendered code{background:#f4f4f4}',
+    '.rendered pre{overflow:auto;background:#f4f4f4;padding:6px}',
+    '.rendered pre>code{display:block}',
+    '.rendered table{border-collapse:collapse}',
+    '.rendered table th,.rendered table td{padding:4px 8px;border:1px solid #000}',
+    '.rendered ul{margin-left:0;padding-left:2em}',
+    '.rendered acronym{text-decoration:none;border-bottom:1px dotted #888;cursor:help}',
+    '.rendered blockquote{margin-left:.6em;padding-left:1em;border-left:.4em solid #ddd}',
+    '.rendered .caps{font-variant:small-caps;text-transform:lowercase;letter-spacing:.1em}',
+    '.rendered img{max-width:100%;height:auto}',
+    '.rendered .footnote{font-size:.9em}'
+  ].join('\n');
+
+  const PLACEHOLDER_IMG = 'data:image/svg+xml,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="120" height="60"><rect width="120" height="60" fill="#ddd"/>' +
+    '<text x="60" y="35" font-size="12" text-anchor="middle" fill="#555" font-family="sans-serif">immagine</text></svg>'
+  );
+
+  const style = document.createElement('style');
+  style.id = 'rendered-css';
+  style.textContent = RENDERED_CSS;
+  document.head.appendChild(style);
+
+  const escapeHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  /* Ripulisce l'HTML prodotto da Textile prima di mostrarlo (Textile accetta HTML libero):
+     toglie script, frame, moduli, gestori on* e indirizzi javascript:. Restituisce un frammento DOM. */
+  const BLOCKED_TAGS = 'script,iframe,frame,frameset,object,embed,link,meta,base,form,style';
+
+  function sanitize(html, opt) {
+    opt = opt || {};
+    const tpl = document.createElement('template');
+    tpl.innerHTML = html;
+    const root = tpl.content;
+    $$(BLOCKED_TAGS, root).forEach(n => n.remove());
+    $$('*', root).forEach(el => {
+      Array.from(el.attributes).forEach(at => {
+        const name = at.name.toLowerCase();
+        const value = at.value.replace(/[\u0000- ]/g, '').toLowerCase();
+        if (name.indexOf('on') === 0) {
+          el.removeAttribute(at.name);
+        } else if (/^(href|src|xlink:href|action|formaction)$/.test(name) && /^(javascript|vbscript|data:text\/html)/.test(value)) {
+          el.removeAttribute(at.name);
+        } else if (opt.stripIds && name === 'id') {
+          el.removeAttribute(at.name);
+        }
+      });
+      if (el.tagName === 'A' && /^https?:/i.test(el.getAttribute('href') || '')) {
+        el.setAttribute('target', '_blank');
+        el.setAttribute('rel', 'noopener noreferrer');
+      }
+      if (opt.placeholderImages && el.tagName === 'IMG') {
+        el.setAttribute('src', PLACEHOLDER_IMG);
+      }
+    });
+    return root;
+  }
+
+  /* ---------- Elementi ---------- */
+
+  const input = $('#tx_input');
+  const preview = $('#text_preview');
+  const htmlOutput = $('#html_output');
+  const saveState = $('#save_state');
+  const toastEl = $('#toast');
+
+  let toastTimer;
+  function toast(message) {
+    toastEl.textContent = message;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+  }
+
+  /* ---------- Conversione e salvataggio automatico ---------- */
+
+  const DEBOUNCE_MS = 120;
+  let lastText = null;
+  let renderTimer;
+
+  function timeLabel() {
+    const d = new Date();
+    return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+  }
+
+  function save() {
+    const ok = store.set(input.value);
+    saveState.textContent = ok ? 'Salvato alle ' + timeLabel() : 'Salvataggio non disponibile';
+  }
+
+  function render(force) {
+    const text = input.value;
+    if (!force && text === lastText) { return; }
+    lastText = text;
+
+    let html;
+    if (typeof textile === 'undefined') {
+      html = '<p><strong>Libreria textile.js non trovata.</strong> Il file <code>textile.js</code> deve stare ' +
+        'nella stessa cartella di questa pagina, con questo nome esatto.</p>';
+      preview.replaceChildren(sanitize(html));
+      htmlOutput.value = 'Libreria textile.js non trovata: copia textile.js nella stessa cartella della pagina.';
+      saveState.textContent = '';
+      return;
+    }
+    try {
+      html = textile.convert(text);
+    } catch (err) {
+      html = '<p>Errore nella conversione: ' + escapeHtml(err && err.message) + '</p>';
+    }
+    preview.replaceChildren(sanitize(html));
+    htmlOutput.value = html;
+    save();
+  }
+
+  function scheduleRender() {
+    clearTimeout(renderTimer);
+    renderTimer = setTimeout(render, DEBOUNCE_MS);
+  }
+
+  // Posizione del cursore scelta dall'utente (per inserire gli esempi dove sta scrivendo)
+  let lastSel = null;
+  function rememberSelection() { lastSel = { start: input.selectionStart, end: input.selectionEnd }; }
+
+  input.addEventListener('input', () => { rememberSelection(); scheduleRender(); });
+  ['keyup', 'mouseup', 'select'].forEach(evt => input.addEventListener(evt, rememberSelection));
+
+  // Salva subito se la pagina viene chiusa o nascosta prima che scatti il rinvio
+  function flush() { clearTimeout(renderTimer); render(); }
+  window.addEventListener('pagehide', flush);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) { flush(); } });
+
+  $('#btn_clear').addEventListener('click', () => {
+    if (input.value.trim() && !window.confirm("Svuotare l'editor? Il testo salvato verrà eliminato.")) { return; }
+    input.value = '';
+    lastSel = null;
+    render(true);
+    input.focus();
+  });
+
+  /* ---------- Schede ---------- */
+
+  const tabLinks = $$('.tab a[href^="#"]');
+
+  function showPane(id) {
+    tabLinks.forEach(a => {
+      const on = a.hash === '#' + id;
+      a.parentNode.classList.toggle('current', on);
+      a.setAttribute('aria-selected', on ? 'true' : 'false');
+      $(a.hash).classList.toggle('active', on);
+    });
+  }
+
+  tabLinks.forEach(a => {
+    a.setAttribute('role', 'tab');
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      showPane(a.hash.slice(1));
+    });
+  });
+
+  /* ---------- Stampa ed esportazione ---------- */
+
+  function documentTitle() {
+    const h = $('h1, h2, h3', preview);
+    return (h && h.textContent.trim()) || 'Documento';
+  }
+
+  function slug(text) {
+    return text.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'documento';
+  }
+
+  function buildDocument(bodyHtml, title) {
+    return '<!DOCTYPE html>\n<html lang="it">\n<head>\n<meta charset="utf-8">\n' +
+      '<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
+      '<title>' + escapeHtml(title) + '</title>\n<style>\n' + RENDERED_CSS + '\n' +
+      'body{font-family:Georgia,"Times New Roman",serif;max-width:50rem;margin:2rem auto;padding:0 1rem}\n' +
+      '.rendered{font-size:12pt}\n' +
+      '@media print{body{margin:0;max-width:none}}\n' +
+      '</style>\n</head>\n<body>\n<div class="rendered">\n' + bodyHtml + '\n</div>\n</body>\n</html>\n';
+  }
+
+  function download(filename, text, mime) {
+    const url = URL.createObjectURL(new Blob([text], { type: mime + ';charset=utf-8' }));
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function isEmpty() {
+    if (!input.value.trim()) { toast("Niente da esportare: l'editor è vuoto"); return true; }
+    return false;
+  }
+
+  $('#btn_download_html').addEventListener('click', () => {
+    if (isEmpty()) { return; }
+    render();
+    const title = documentTitle();
+    download(slug(title) + '.html', buildDocument(preview.innerHTML, title), 'text/html');
+  });
+
+  $('#btn_download_textile').addEventListener('click', () => {
+    if (isEmpty()) { return; }
+    download(slug(documentTitle()) + '.textile', input.value, 'text/plain');
+  });
+
+  $('#btn_print').addEventListener('click', () => {
+    if (isEmpty()) { return; }
+    render();
+    const frame = document.createElement('iframe');
+    frame.setAttribute('aria-hidden', 'true');
+    frame.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0;visibility:hidden';
+    document.body.appendChild(frame);
+
+    const win = frame.contentWindow;
+    const doc = win.document;
+    doc.open();
+    doc.write(buildDocument(preview.innerHTML, documentTitle()));
+    doc.close();
+
+    const cleanup = () => { if (frame.parentNode) { frame.remove(); } };
+    const images = Array.from(doc.images).map(img => img.complete ? null : new Promise(res => { img.onload = img.onerror = res; }));
+    Promise.all(images).then(() => {
+      win.addEventListener('afterprint', cleanup);
+      win.focus();
+      win.print();
+      setTimeout(cleanup, 60000); // rete di sicurezza se afterprint non scatta
+    });
+  });
+
+  /* ---------- Scheda Sintassi ---------- */
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise((resolve, reject) => {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.cssText = 'position:fixed;left:-9999px;top:0';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      ta.remove();
+      ok ? resolve() : reject(new Error('copia non riuscita'));
+    });
+  }
+
+  function insertIntoEditor(text) {
+    const value = input.value;
+    const start = lastSel ? Math.min(lastSel.start, value.length) : value.length;
+    const end = lastSel ? Math.min(lastSel.end, value.length) : value.length;
+    const before = value.slice(0, start);
+    const after = value.slice(end);
+
+    // separa l'esempio dal testo circostante con una riga vuota
+    const gapBefore = !before ? '' : before.endsWith('\n\n') ? '' : before.endsWith('\n') ? '\n' : '\n\n';
+    const gapAfter = !after ? '' : after.startsWith('\n\n') ? '' : after.startsWith('\n') ? '\n' : '\n\n';
+    const chunk = gapBefore + text + gapAfter;
+
+    input.focus();
+    input.setSelectionRange(start, end);
+    // execCommand mantiene la cronologia annulla/ripeti dell'editor; setRangeText è il ripiego
+    let done = false;
+    try { done = document.execCommand('insertText', false, chunk); } catch (e) { done = false; }
+    if (!done) {
+      input.setRangeText(chunk, start, end, 'end');
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+    }
+    const caret = start + chunk.length - gapAfter.length;
+    input.setSelectionRange(caret, caret);
+    rememberSelection();
+    render(true);
+    toast("Esempio inserito nell'editor");
+  }
+
+  const normalize = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+
+  function buildGuide() {
+    const guide = $('#syntax_guide');
+    const data = window.SINTASSI;
+    if (typeof textile === 'undefined') {
+      guide.textContent = 'La guida richiede textile.js, che non è stato caricato.';
+      return;
+    }
+    if (!Array.isArray(data)) {
+      guide.textContent = 'Contenuto della guida non disponibile (sintassi.js non caricato).';
+      return;
+    }
+
+    const el = (tag, className, text) => {
+      const node = document.createElement(tag);
+      if (className) { node.className = className; }
+      if (text != null) { node.textContent = text; }
+      return node;
+    };
+
+    // Intestazione fissa: ricerca e indice
+    const head = el('div', 'sx-head');
+    const search = el('input', 'sx-search');
+    search.type = 'search';
+    search.placeholder = 'Cerca nella guida (es. tabella, grassetto, link)';
+    search.setAttribute('aria-label', 'Cerca nella guida alla sintassi');
+    const count = el('div', 'sx-count');
+    count.setAttribute('aria-live', 'polite');
+    const index = el('nav', 'sx-index');
+    index.setAttribute('aria-label', 'Indice della guida');
+    head.append(search, index, count);
+
+    const body = el('div', 'sx-body');
+    const empty = el('p', 'sx-empty', 'Nessun risultato. Prova con un\'altra parola.');
+    empty.hidden = true;
+
+    const sections = data.map(sec => {
+      const wrap = el('section', 'sx-sec');
+      wrap.id = 'sx-' + sec.id;
+      wrap.append(el('h2', null, sec.titolo), el('p', 'sx-intro', sec.intro));
+
+      const items = sec.esempi.map(ex => {
+        const box = el('div', 'sx-ex');
+
+        const bar = el('div', 'sx-bar');
+        const btnInsert = el('button', 'sx-btn sx-insert', 'Inserisci');
+        btnInsert.type = 'button';
+        btnInsert.title = "Inserisce l'esempio nell'editor, nel punto del cursore";
+        btnInsert.addEventListener('click', () => insertIntoEditor(ex.codice));
+        const btnCopy = el('button', 'sx-btn', 'Copia');
+        btnCopy.type = 'button';
+        btnCopy.addEventListener('click', () => {
+          copyText(ex.codice).then(() => toast('Esempio copiato'), () => toast('Copia non riuscita'));
+        });
+        bar.append(el('span', 'sx-nota', ex.nota), el('span', 'sx-actions'));
+        bar.lastChild.append(btnInsert, btnCopy);
+
+        const grid = el('div', 'sx-grid');
+        const codeCell = el('div');
+        const pre = el('pre', 'sx-code');
+        pre.append(el('code', null, ex.codice));
+        codeCell.append(el('div', 'sx-cap', 'Codice'), pre);
+
+        const outCell = el('div');
+        const out = el('div', 'sx-out rendered');
+        try {
+          out.replaceChildren(sanitize(textile.convert(ex.codice), { stripIds: true, placeholderImages: true }));
+        } catch (err) {
+          out.textContent = 'Anteprima non disponibile';
+        }
+        outCell.append(el('div', 'sx-cap', 'Risultato'), out);
+
+        grid.append(codeCell, outCell);
+        box.append(bar, grid);
+        wrap.append(box);
+        return { node: box, text: normalize(sec.titolo + ' ' + sec.intro + ' ' + ex.nota + ' ' + ex.codice) };
+      });
+
+      body.append(wrap);
+
+      const chip = el('a', 'sx-chip', sec.titolo);
+      chip.href = '#sx-' + sec.id;
+      chip.addEventListener('click', e => {
+        e.preventDefault();
+        search.value = '';
+        applyFilter();
+        wrap.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      });
+      index.append(chip);
+
+      return { node: wrap, chip: chip, items: items, headText: normalize(sec.titolo + ' ' + sec.intro) };
+    });
+    body.append(empty);
+
+    // I link dentro gli esempi sono solo dimostrativi: non devono far uscire dalla pagina
+    body.addEventListener('click', e => {
+      if (e.target.closest && e.target.closest('.sx-out a')) { e.preventDefault(); }
+    });
+
+    function applyFilter() {
+      const words = normalize(search.value).split(/\s+/).filter(Boolean);
+      let shown = 0;
+      sections.forEach(sec => {
+        let any = false;
+        sec.items.forEach(item => {
+          const match = words.every(w => item.text.indexOf(w) !== -1);
+          item.node.hidden = !match;
+          if (match) { any = true; shown++; }
+        });
+        sec.node.hidden = !any;
+        sec.chip.hidden = !any;
+      });
+      empty.hidden = shown !== 0;
+      count.textContent = words.length ? (shown === 1 ? '1 esempio trovato' : shown + ' esempi trovati') : '';
+    }
+    search.addEventListener('input', applyFilter);
+
+    guide.append(head, body);
+  }
+
+  /* ---------- Avvio ---------- */
+
+  buildGuide();
+
+  const saved = store.get();
+  input.value = saved !== null ? saved : DEFAULT_TEXT;
+  render(true);
+  input.focus();
+})();
+
+</script>
+</body>
+</html>
