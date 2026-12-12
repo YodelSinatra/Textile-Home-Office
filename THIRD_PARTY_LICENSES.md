@@ -1,8 +1,8 @@
 # Licenze di terze parti
 
-## textile-js (file `textile.js`)
+## textile-js
 
-Libreria di conversione Textile, inclusa senza modifiche.
+Libreria di conversione Textile, incorporata senza modifiche nel file `Textile Home Office - file unico.html`.
 Progetto: https://github.com/borgar/textile-js
 Licenza: MIT
 
@@ -28,12 +28,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## Guida alla sintassi (file `sintassi.js`)
+## Guida alla sintassi
 
-La struttura e gli esempi della guida derivano dalla pagina "Textile Syntax"
+La struttura e gli esempi della scheda *Sintassi*, incorporata nel file
+`Textile Home Office - file unico.html`, derivano dalla pagina "Textile Syntax"
 di Learn X in Y Minutes (https://learnxinyminutes.com/), licenza
 Creative Commons Attribution-ShareAlike 3.0
 (https://creativecommons.org/licenses/by-sa/3.0/).
 Il contenuto è stato tradotto in italiano, riorganizzato e corretto.
-Il solo file `sintassi.js` resta quindi distribuito con la stessa licenza
-CC BY-SA 3.0, mentre il resto del progetto è sotto licenza MIT.
+Le parti derivate restano quindi distribuite con la stessa licenza CC BY-SA 3.0,
+mentre il resto del progetto è sotto licenza MIT.
