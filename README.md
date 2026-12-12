@@ -10,23 +10,23 @@ Editor [Textile](https://textile-lang.com/) che gira interamente nel browser: sc
 - **Stampa** con gli stili dell'anteprima
 - **Esportazione** in `.html` (pagina autonoma) e `.textile` (testo sorgente)
 - Anteprima ripulita da script e gestori di eventi, così si può incollare anche testo non fidato
-- Funziona offline e aprendo direttamente `index.html`, senza server
+- **Un solo file**: libreria, guida e logica sono incorporate, funziona offline senza installare nulla
 
 ## Uso
 
-Scarica il repository e apri `index.html` in un browser. In alternativa pubblicalo con GitHub Pages.
+Scarica `Textile Home Office - file unico.html` e aprilo in un browser. Non servono altri file.
 
-## Struttura
+Per pubblicarlo online con GitHub Pages, rinomina il file in `index.html`, poi vai in *Settings, Pages*, scegli il branch `main` e salva.
+
+## Contenuto del repository
 
 | File | Contenuto |
 | --- | --- |
-| `index.html` | Pagina, stili e icona incorporata |
-| `app.js` | Logica dell'editor, schede, stampa, esportazione, guida |
-| `sintassi.js` | Contenuto della guida alla sintassi |
-| `textile.js` | Libreria [textile-js](https://github.com/borgar/textile-js) 2.1.1 (non modificata), da tenere nella stessa cartella di `index.html` |
-| `Textile Home Office - file unico.html` | Stessa app con tutto incorporato in un solo file, utile per averla in locale senza dipendenze |
+| `Textile Home Office - file unico.html` | L'applicazione completa |
+| `LICENSE` | Licenza MIT |
+| `THIRD_PARTY_LICENSES.md` | Licenze dei componenti di terzi incorporati |
 
 ## Licenza
 
 Codice dell'applicazione: [MIT](LICENSE).
-Le licenze e i riconoscimenti dei componenti di terzi sono in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md): `textile.js` è MIT, mentre la guida in `sintassi.js` è derivata da un testo CC BY-SA 3.0.
+Nel file sono incorporati la libreria [textile-js](https://github.com/borgar/textile-js) (MIT) e una guida alla sintassi derivata da un testo CC BY-SA 3.0. Dettagli in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
